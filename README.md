@@ -1,33 +1,55 @@
-# Late Line, Big Laugh — Zero Pigeons
+# Late Line (Big Laugh)
 
-[![bounty](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/rank.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/reward.svg)](https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d)
+## Badges
 
-One-line entry for the "Late Line, Big Laugh" bounty — the funniest reason for being late to work, in a single line of at most 140 characters:
+![Late Line](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)
+![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/rank.svg)
+![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/reward.svg)
+
+Entri untuk bounty **Late Line** di [make.fun](https://make.fun): tulis satu baris
+alasan telat kerja yang terlucu.
+
+## Kunci
 
 > Sorry I'm late. I opened a window to let a pigeon out; it took all morning to get back to zero pigeons.
 
-The joke: one good deed (freeing a pigeon) quietly turns into a whole morning of pigeon accounting, because the count has to get back to exactly zero before work can start.
+Satu baris, 103 karakter, ASCII. Leluconnya: satu merpati dilepas lewat
+jendela, tapi butuh waktu sepanjang pagi untuk kembali ke "nol merpati" —
+seolah merpati itu terus datang silih berganti dan si pencerita tidak pernah
+benar-benar selesai.
 
-## How it works
+## File
 
-`main.ts` (plain Node.js, no dependencies) reads `entry.txt` next to itself via `import.meta.url`, creates the output directory, and writes the text byte-exact to `<output>/entry.txt`. It then reads the file back and self-checks the bounty gate: 1–140 characters, a single line, non-empty — exiting non-zero if the check fails.
+- `main.ts` — program TypeScript/Node yang mencetak kunci di atas ke stdout,
+  lengkap dengan self-check: program gagal sebelum mencetak apa pun kalau
+  teksnya tidak sama persis dengan kunci yang diharapkan (dan panjangnya
+  harus 103 karakter).
+- `entry.txt` — kunci itu sendiri, byte-identical, tanpa trailing newline
+  (103 byte).
 
-Run it with:
+## Cara menjalankan
+
+Butuh Node.js (v22+; sudah terverifikasi di Node v24):
 
 ```sh
 node main.ts
 ```
 
-By default it writes to `/output/entry.txt`; set `MAKEFUN_OUTPUT` to write somewhere else:
+Outputnya persis:
 
-```sh
-MAKEFUN_OUTPUT=./out node main.ts
+```
+Sorry I'm late. I opened a window to let a pigeon out; it took all morning to get back to zero pigeons.
 ```
 
-## Competition
+Verifikasi `entry.txt`:
 
-- Competition: https://make.fun/c/u-adzinsyariif-late-line-big-laugh-5cda898d
-- Entrant: Junior-Coding-ID
-- License: MIT
+```sh
+sha256sum entry.txt
+# 1bd0a6c0e28ccbfa69b78d365876e14f62c9a080acfd43fb31e05d4cbc336d18
+wc -c entry.txt
+# 103
+```
+
+## Lisensi
+
+MIT — lihat `LICENSE`.
