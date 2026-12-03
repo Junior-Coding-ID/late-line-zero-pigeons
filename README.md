@@ -2,9 +2,9 @@
 
 ## Badges
 
-![Late Line](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)
-![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/rank.svg)
-![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/reward.svg)
+[![Late Line](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![Rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![Reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Junior-Coding-ID/late-line-zero-pigeons/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 Entri untuk bounty **Late Line** di [make.fun](https://make.fun): tulis satu baris
 alasan telat kerja yang terlucu.
